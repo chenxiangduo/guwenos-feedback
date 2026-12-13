@@ -1,0 +1,56 @@
+name: "技术改进 / 代码片段建议（给技术同学）"
+description: "针对前端样式、交互逻辑或排查思路，提供根因分析、最小复现或局部代码片段"
+title: "[Tech] "
+labels: ["type:code-suggestion", "status:triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        本仓库为闭源产品的零代码反馈入口。欢迎技术同学直接附上**根因分析、CSS/JS 局部修补片段或最小复现代码（MRE）**，
+        核心团队核对后会合入主代码库，并在上线后同步关闭本单。
+
+  - type: input
+    id: target
+    attributes:
+      label: "关联页面 / 问题链接"
+      description: "可填写线上 URL，或关联的已有 Issue 编号（如 #12）"
+      placeholder: "https://guwenos.cn/... 或 关联 #12"
+    validations:
+      required: true
+
+  - type: textarea
+    id: root_cause
+    attributes:
+      label: "问题现象与技术根因分析"
+      description: "通过 DevTools（Network / Console / Elements）观察到的具体原因"
+      placeholder: "例如：在 1280px 宽度下，导航容器缺少 flex-wrap 导致右侧按钮溢出..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: snippet
+    attributes:
+      label: "建议的局部代码 / 样式片段或最小复现"
+      description: "请用 Markdown 代码块贴出建议改法（css / js / html 等）"
+      placeholder: |
+        ```css
+        /* 示例：建议补充的样式 */
+        ```
+    validations:
+      required: true
+
+  - type: textarea
+    id: verification
+    attributes:
+      label: "建议验收方式"
+      placeholder: "例如：在 1280×800 和 1440×900 视口下验证按钮不换行且点击可弹出登录窗。"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "提交前确认"
+      options:
+        - label: "我已确认内容不包含任何敏感数据、抓包 Token 或私有凭据"
+          required: true

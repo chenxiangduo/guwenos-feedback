@@ -1,0 +1,99 @@
+name: "Bug 反馈（缺陷上报）"
+description: "上报页面报错、功能异常、交互卡顿或样式错位（支持直接粘贴截图）"
+title: "[Bug] "
+labels: ["type:bug", "status:triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请先在 Issues 中搜索关键词避免重复。
+        **安全红线**：截图与文字中请务必隐去真实客户名称、未脱敏访谈/财务/人事数据及任何密钥。
+
+  - type: dropdown
+    id: module
+    attributes:
+      label: "所属功能模块"
+      description: "选择最接近的问题区域"
+      options:
+        - "登录 / 注册 / 账号安全"
+        - "首页门厅 / 项目切换（云端 & 本机）"
+        - "本机文件助手（Local Connector）"
+        - "项目资料上传与解析"
+        - "调研访谈与纪要整理"
+        - "研究中心 / 问题诊断 / 成果交付"
+        - "AI 对话与生成质量"
+        - "自我成长（Self-Growth）"
+        - "订阅 / 支付 / 额度计费"
+        - "界面排版 / 性能 / 其他"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: "自评严重程度"
+      description: "最终优先级由团队分诊确认"
+      options:
+        - "P0 - 阻塞（无法登录、核心功能完全不可用、数据异常）"
+        - "P1 - 重要（功能报错或结果不对，但有绕过方式）"
+        - "P2 - 体验微调（文案、排版、按钮样式、局部交互瑕疵）"
+    validations:
+      required: true
+
+  - type: input
+    id: page_url
+    attributes:
+      label: "问题页面地址与发生时间"
+      description: "例如：https://guwenos.cn/consultant/ · 2026-12-13 21:30"
+      placeholder: "https://guwenos.cn/..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro_steps
+    attributes:
+      label: "复现步骤"
+      description: "按 1、2、3 写清楚从打开页面到触发问题的操作步骤"
+      placeholder: |
+        1. 打开 https://guwenos.cn 并点击「进入工作台」
+        2. 切换到「...」页面，点击「...」
+        3. 页面出现报错 / 无响应
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_vs_actual
+    attributes:
+      label: "预期结果 vs 实际结果"
+      placeholder: |
+        - 预期结果：
+        - 实际结果：
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "截图 / 录屏 / 控制台报错（强烈建议）"
+      description: "可直接 Ctrl+V 粘贴脱敏后的截图，或贴出浏览器 F12 Console / Network 关键报错信息"
+      placeholder: "在此粘贴脱敏截图或关键报错文本..."
+    validations:
+      required: false
+
+  - type: input
+    id: environment
+    attributes:
+      label: "浏览器与操作系统"
+      placeholder: "例如：Chrome 131 / Windows 11 / 1440×900"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "提交前确认"
+      options:
+        - label: "我已搜索现有 Issues，确认这不是重复问题"
+          required: true
+        - label: "我已确认文字与截图中不包含客户未脱敏数据、个人密码或 API 密钥"
+          required: true

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "站内「一键反馈」（普通用户快捷入口）"
+    url: "https://guwenos.cn"
+    about: "无需 GitHub 账号，直接在工作台内截屏提交使用反馈。"
+  - name: "查看近期版本更新日志（CHANGELOG）"
+    url: "https://github.com/chenxiangduo/guwenos-feedback/blob/main/CHANGELOG.md"
+    about: "提单前可先核对最新已上线修复项，避免重复提交。"

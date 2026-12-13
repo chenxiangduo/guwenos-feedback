@@ -1,0 +1,50 @@
+name: "体验优化 / 新需求建议"
+description: "提出流程简化、界面体验改进或新咨询工作流需求"
+title: "[建议] "
+labels: ["type:enhancement", "status:triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎提出任何能让顾问工作台更好用的建议！新需求将在每周例会统一评估排期。
+
+  - type: dropdown
+    id: module
+    attributes:
+      label: "关联模块"
+      options:
+        - "登录 / 首次体验引导"
+        - "项目管理（云端 & 本机）"
+        - "调研访谈 / 资料解析"
+        - "问题诊断 / 报告交付"
+        - "AI 工作流与提示词质量"
+        - "自我成长（Self-Growth）"
+        - "全局交互 / 视觉规范 / 其他"
+    validations:
+      required: true
+
+  - type: textarea
+    id: scenario
+    attributes:
+      label: "使用场景与当前痛点"
+      description: "你在完成什么咨询工作时，遇到了什么不顺手或耗时的地方？"
+      placeholder: "例如：在做项目诊断汇总时，目前需要..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "你期待的改进方案"
+      description: "越具体越好，可直接粘贴参考截图或手绘草图（注意脱敏）"
+      placeholder: "希望增加 / 简化为..."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "提交前确认"
+      options:
+        - label: "我已确认内容与附件不包含客户未脱敏数据或敏感凭据"
+          required: true
