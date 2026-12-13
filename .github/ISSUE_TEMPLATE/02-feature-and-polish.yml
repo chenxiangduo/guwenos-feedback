@@ -1,23 +1,37 @@
-name: "体验优化 / 新需求建议"
-description: "提出流程简化、界面体验改进或新咨询工作流需求"
+name: "体验优化 / 新功能深化"
+description: "觉得哪一步不好用、太绕，或想增加新功能、把现有某一步继续做深做细"
 title: "[建议] "
 labels: ["type:enhancement", "status:triage"]
 body:
   - type: markdown
     attributes:
       value: |
-        欢迎提出任何能让顾问工作台更好用的建议！新需求将在每周例会统一评估排期。
+        哪怕暂时讲得不够专业也没关系，照着下面几个小问题随手填就行！
+        （不知道怎么写可先看 1 分钟指南：[GUIDE.md](https://github.com/chenxiangduo/guwenos-feedback/blob/main/GUIDE.md)）
+
+  - type: dropdown
+    id: feedback_kind
+    attributes:
+      label: "这条建议属于哪一类？"
+      options:
+        - "现有某一步不好用 / 流程太绕 / 看不懂"
+        - "现有功能不够深，希望在第 X 步继续深化细化"
+        - "希望新增一个全新功能或咨询工作流"
+        - "界面排版、文案或视觉质感优化"
+    validations:
+      required: true
 
   - type: dropdown
     id: module
     attributes:
       label: "关联模块"
       options:
-        - "登录 / 首次体验引导"
-        - "项目管理（云端 & 本机）"
-        - "调研访谈 / 资料解析"
-        - "问题诊断 / 报告交付"
-        - "AI 工作流与提示词质量"
+        - "首页门厅 / 登录注册 / 首次引导"
+        - "项目管理（云端 & 本机文件助手）"
+        - "项目资料上传与解析"
+        - "调研访谈 / 纪要整理"
+        - "研究中心 / 问题诊断 / 成果交付"
+        - "AI 对话与提示词生成质量"
         - "自我成长（Self-Growth）"
         - "全局交互 / 视觉规范 / 其他"
     validations:
@@ -26,20 +40,34 @@ body:
   - type: textarea
     id: scenario
     attributes:
-      label: "使用场景与当前痛点"
-      description: "你在完成什么咨询工作时，遇到了什么不顺手或耗时的地方？"
-      placeholder: "例如：在做项目诊断汇总时，目前需要..."
+      label: "你当时在做什么？卡在第几步 / 哪里觉得不够用？"
+      description: "按真实操作顺序写两三句即可"
+      placeholder: |
+        - 当时场景：例如在做某项目的访谈诊断汇总
+        - 卡在第几步：走到第 2 步时发现...
     validations:
       required: true
 
   - type: textarea
     id: proposal
     attributes:
-      label: "你期待的改进方案"
-      description: "越具体越好，可直接粘贴参考截图或手绘草图（注意脱敏）"
-      placeholder: "希望增加 / 简化为..."
+      label: "你希望怎么优化或深化？（理想流程/结果）"
+      description: "如果让你来定，这一步改成什么样最顺手？最好能产出什么结果？"
+      placeholder: |
+        希望改进为：
+        1. 第一步：...
+        2. 第二步：...
+        3. 最终结果：...
     validations:
       required: true
+
+  - type: textarea
+    id: reference
+    attributes:
+      label: "截图 / 手绘草图 / 同类软件参考（可选，支持 Ctrl+V 贴图）"
+      placeholder: "有当前页面截图或想参考的别家软件截图，可直接粘贴在这里..."
+    validations:
+      required: false
 
   - type: checkboxes
     id: checks

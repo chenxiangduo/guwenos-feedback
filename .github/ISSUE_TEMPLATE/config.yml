@@ -1,8 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: "站内「一键反馈」（普通用户快捷入口）"
+  - name: "📖 第一次来？先看 1 分钟反馈操作手册（附万能写法）"
+    url: "https://github.com/chenxiangduo/guwenos-feedback/blob/main/GUIDE.md"
+    about: "不确定能提哪些问题，或讲不清楚怎么写？看这篇 1 分钟图文引导就能直接上手。"
+  - name: "💬 站内「一键反馈」（免登录 GitHub 快捷入口）"
     url: "https://guwenos.cn"
-    about: "无需 GitHub 账号，直接在工作台内截屏提交使用反馈。"
-  - name: "查看近期版本更新日志（CHANGELOG）"
+    about: "不想登 GitHub 时，直接在工作台内点击「一键反馈」截屏提交。"
+  - name: "🚀 查看近期版本更新日志（CHANGELOG）"
     url: "https://github.com/chenxiangduo/guwenos-feedback/blob/main/CHANGELOG.md"
     about: "提单前可先核对最新已上线修复项，避免重复提交。"

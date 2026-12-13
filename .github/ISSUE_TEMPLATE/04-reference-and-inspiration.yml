@@ -1,0 +1,61 @@
+name: "参考案例 / 同类软件灵感（截图抄作业）"
+description: "看到其他网站、AI 工具或软件里很顺手的界面、交互或功能，贴图/贴链接推荐我们参考借鉴"
+title: "[参考] "
+labels: ["type:enhancement", "status:triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        好点子不一定非要自己从零画原型！看到任何同类软件、官网或工具里做得特别顺手的地方，
+        直接贴个截图或链接，一句话告诉我们“好在哪里、想用在顾问工作台哪一步”就行。
+
+  - type: input
+    id: ref_source
+    attributes:
+      label: "参考对象名称或链接"
+      description: "例如：懂行网站登录页 / Notion 侧边栏 / Linear 快捷键 / 某网站 URL"
+      placeholder: "名称或链接..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: target_area
+    attributes:
+      label: "建议应用到顾问工作台的哪一块？"
+      options:
+        - "首页门厅 / 登录注册"
+        - "项目工作台整体布局与导航"
+        - "资料导入 / 调研访谈"
+        - "分析诊断 / 报告输出"
+        - "AI 对话与辅助生成"
+        - "自我成长（Self-Growth）"
+        - "整体视觉风格 / 动效 / 其他"
+    validations:
+      required: true
+
+  - type: textarea
+    id: why_good
+    attributes:
+      label: "它最值得借鉴的点是什么？"
+      description: "用大白话写 1~3 条就行，例如：一步直达不用填一堆表、配色克制、进度反馈很清晰"
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: "参考截图或录屏（支持 Ctrl+V 直接粘贴）"
+      placeholder: "在此直接粘贴参考界面截图（注意隐去个人隐私或客户敏感信息）..."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "提交前确认"
+      options:
+        - label: "我已确认文字与截图中不包含客户未脱敏数据或敏感凭据"
+          required: true
